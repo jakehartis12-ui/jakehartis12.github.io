@@ -18,3 +18,5 @@ Update your content in index.html. Change theme colors in the :root section of s
 
 PUBLISHING
 Upload the three website files to GitHub Pages, Netlify, or another static hosting provider.
+
+Zara case study: open index.html and click the Zara project. The dedicated page uses local screenshots and the original PDF in assets/zara/. Keep this folder intact when publishing. The live demo link requires internet access.
